@@ -18,7 +18,7 @@
 2. Podjela poslova
 3. Sažetak zadatka
 
----
+
 
 ### DRUGI SASTANAK
 
@@ -36,7 +36,7 @@
 ### Teme:
 1. Definiranje funkcijskih i nefunkcijskih zahtjeva projekta
 
----
+
 
 ### TREĆI SASTANAK
 
