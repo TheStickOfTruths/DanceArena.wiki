@@ -5,7 +5,7 @@
 **Datum:** 14.10.2025.
 **Trajanje:** 90 minuta
 
-### Prisutni:
+**Prisutni**:
 * Kristijan Karanušić
 * Roko Čačija
 * Luka Golub
@@ -13,7 +13,7 @@
 * Luka Rako
 * Karlo Višnjovski
 
-### Teme:
+**Teme**:
 1. Upoznavanje sa GitHub-om
 2. Podjela poslova
 3. Sažetak zadatka
@@ -25,7 +25,7 @@
 **Datum:** 21.10.2025.
 **Trajanje:** 90 minuta
 
-### Prisutni:
+**Prisutni**:
 * Kristijan Karanušić
 * Roko Čačija
 * Luka Golub
@@ -33,7 +33,7 @@
 * Luka Rako
 * Karlo Višnjovski
 
-### Teme:
+**Teme**:
 1. Definiranje funkcijskih i nefunkcijskih zahtjeva projekta
 
 
@@ -43,14 +43,14 @@
 **Datum:** 06.11.2025.
 **Trajanje:** 60 minuta
 
-### Prisutni:
+**Prisutni**:
 * Kristijan Karanušić
 * Roko Čačija
 * Luka Golub
 * Luka Rako
 * Karlo Višnjovski
 
-### Teme:
+**Teme**:
 1. Implementacija baze podataka
 2. Diskutiranje obrazaca uporabe (Use Cases)
 3. Plan pripreme za predaju
