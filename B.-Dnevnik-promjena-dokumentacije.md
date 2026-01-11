@@ -4,6 +4,8 @@
 | 0.2   | Većinski dovršena 1. stranica                                                                          | Luka Rako                             | 20.10.2025.  |
 | 0.3   | Dovršena 2. stranica                                                                                   | Luka Rako, Kristijan Karanušić        | 21.10.2025.  |
 | 0.4   | Dovršena 3. stranica osim opisa osnovnog tijeka                                                        | Luka Rako                             | 5.11.2025.  |
+| 0.5   | Kiki dopiši se Lmao                                                                                    |                                       | 5.11.2025.  |
+| 0.6   | Dovršena 5. stranica                                                                                   | Luka Rako                             | 11.1.2026.  |
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.
 >
