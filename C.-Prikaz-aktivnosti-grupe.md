@@ -54,3 +54,21 @@
 1. Implementacija baze podataka
 2. Diskutiranje obrazaca uporabe (Use Cases)
 3. Plan pripreme za predaju
+
+
+
+### ČETVRTI SASTANAK
+
+**Datum:** 09.01.2026.
+**Trajanje:** 45 minuta
+
+**Prisutni**:
+* Kristijan Karanušić
+* Roko Čačija
+* Luka Golub
+* Luka Rako
+* Karlo Višnjovski
+
+**Teme**:
+1. Utvrđivanje preostalih funkcionalnosti za Alpha verziju
+2. Dogovor o načinu izrade preostale dokumentacije
