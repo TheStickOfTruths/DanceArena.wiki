@@ -8,6 +8,7 @@
 | 0.6   | Dovršena 5. stranica                                                                                   | Luka Rako                             | 11.1.2026.  |
 | 0.7 | Stvoren popis literature | Kristijan Karanušić | 13.01.2026. |
 | 0.8 | Većinski dovršena 7. stranica | Kristijan Karanušić | 13.01.2026. |
+| 0.9 | Testiranje komponenti dodano 6. stranici. | Kristijan Karanušić | 20.01.2026.|
 
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.
