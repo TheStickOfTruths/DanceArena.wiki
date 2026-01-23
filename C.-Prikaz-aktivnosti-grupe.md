@@ -75,8 +75,7 @@
 
 ---
 # Tablica aktivnosti
-| #  | Stavka | Kristijan Karanušić | Roko Čačija | Luka Golub | Šimun Vrsalović | Luka Rako | Karlo Višnjovski |
-## Roko Čačija
+
 
 | #  | Aktivnost | Sati |
 |----|-----------|-----|
@@ -134,16 +133,17 @@
 
 | #  | Aktivnost | Sati |
 |----|-----------|-----|
-| 1  | Opis projektnog zadatka | |
-| 2  | Funkcionalni zahtjevi ||
-| 3  | Opis pojedinih obrazaca ||
-| 4  | Dijagram obrazaca ||
-| 5  | Sekvencijski dijagrami ||
-| 6  | Opis ostalih zahtjeva ||
-| 7  | Dijagram komponenti ||
-| 8  | Dijagram razmještaja ||
-| 9  | Zaključak i budući rad ||
-| 10 | Izrada prezentacije ||
+| 1  | Opis projektnog zadatka | 4 |
+| 2  | Funkcionalni zahtjevi | 3 |
+| 3  | Opis pojedinih obrazaca | 3 |
+| 4  | Dijagram obrazaca | 4 |
+| 5  | Sekvencijski dijagrami | 2 |
+| 6  | Opis ostalih zahtjeva | 3 |
+| 7  | Dijagram komponenti | 1.5 |
+| 8  | Dijagram razmještaja | 1 |
+| 9  | Zaključak i budući rad | 1 |
+| 10 | Izrada prezentacije | 0.5 |
+| 11 | Izrada wiki stranice | 1 |
 
 ## Kristijan Karanušić
 
@@ -160,3 +160,6 @@
 | 9  | Popis literature | 0.5 |
 | 10 | Izrada prezentacije | 3 |
 
+#Dijagram pregleda promjena
+
+<img width="1200" height="864" alt="Commits" src="https://github.com/user-attachments/assets/0b6c0153-d77c-47f3-8e64-959a5316b511" />
