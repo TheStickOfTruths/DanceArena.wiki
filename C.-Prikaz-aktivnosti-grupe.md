@@ -75,39 +75,88 @@
 
 ---
 # Tablica aktivnosti
-
 | #  | Stavka | Kristijan Karanušić | Roko Čačija | Luka Golub | Šimun Vrsalović | Luka Rako | Karlo Višnjovski |
-|----|--------|--------------------|-------------|------------|-----------------|-----------|-----------------|
-| 1  | Upravljanje projektom | — | — | — | — | — | — |
-| 2  | Opis projektnog zadatka | — | — | 1h | — | — | — |
-| 3  | Izrada funkcionalnih zahtjeva | 1.5h | 1.5h | 1.5h | 1.5h | 1.5h | 1.5h |
-| 4  | Opis pojedinih obrazaca | — | — | 1h | — | — | — |
-| 5  | Dijagram obrazaca | — | — | — | 3.5h | — | — |
-| 6  | Sekvencijski dijagrami | — | — | — | — | — | — |
-| 7  | Opis ostalih zahtjeva | — | — | — | — | — | — |
-| 8  | Arhitektura i dizajn sustava | 6.5h | 1h | 5h | — | — | — |
-| 9  | Baza podataka | 2h | 3h | 9h | — | — | — |
-|10  | Dijagram razreda | 3.5h | — | — | — | — | — |
-|11  | Dijagram stanja | 6h | — | — | — | — | — |
-|12  | Dijagram aktivnosti | — | — | — | — | — | — |
-|13  | Dijagram komponenti | — | — | — | — | — | — |
-|14  | Korištene tehnologije i alati | 2h | 0.5h | — | — | — | — |
-|15  | Ispitivanje programskog rješenja | 4.5h | 2h | 12h + 1h | — | — | — |
-|16  | Dijagram razmještaja | — | 11.5h | — | 12h | — | — |
-|17  | Dokumentacija | — | 11.5h | — | 12h | — | — |
-|18  | Dnevnik sastajanja | 0.5h | — | — | — | — | — |
-|19  | Zaključak i budući rad | — | — | — | — | — | — |
-|20  | Popis literature | 0.5h | — | — | — | — | — |
-|22  | Izrada početne stranice | — | — | — | 5.5h | — | 9h |
-|23  | Spajanje s bazom podataka | — | 1h | 3h | — | — | — |
-|24  | Autentifikacija i autorizacija | — | 3h | 10h | 5h | — | — |
-|25  | Pohrana datoteka u cloud | — | 4h | — | — | — | — |
-|26  | Upravljanje korisnicima | — | 1h | — | — | — | — |
-|27  | Implementacija uloga (organizator, sudac, klub) | — | 10.5h | — | — | — | — |
-|28  | Izrada aplikacije | — | 16h | 22h | 5.5h | — | 20h |
-|29  | Logout funkcionalnost | — | — | — | — | — | 5h |
-|30  | Implementacija responzivnog sučelja | — | — | — | — | — | 5h |
-|31  | Podaci za demonstraciju aplikacije | — | — | — | — | — | 2h |
-|32  | Plaćanja (PayPal, kotizacije) | — | — | 20h | — | — | — |
-|33  | Testiranje i lokalno pokretanje | — | — | 13h | — | — | — |
+## Roko Čačija
+
+| #  | Aktivnost | Sati |
+|----|-----------|-----|
+| 1  | Stvaranje modela u Djangu | 3 |
+| 2  | Stvaranje strukture platforme pomoću URL-ova | 1 |
+| 3  | Kodiranje funkcionalnih zahtjeva za natjecanja | 8 |
+| 4  | Implementacija sudaca na platformi | 1.5 |
+| 5  | Implementacija voditelja klubova na platformi | 2 |
+| 6  | Implementacija organizatora na platformi | 7 |
+| 7  | Ispunjavanje dokumentacije | 0.5 |
+| 8  | Deployment aplikacije | 11.5 |
+| 9  | Proučavanje materijala JWT | 3 |
+|10  | Implementacija JWT | 3 |
+|11  | Spremanje datoteka u cloud | 4 |
+|12  | Backend funkcije za korisnike | 1 |
+|13  | Backend funkcije za natjecanja | 3.5 |
+|14  | Testiranje funkcija | 2 |
+|15  | Dokumentacija | 1 |
+|16  | Postavljanje DanceArena PayPal računa i implementacija pretplate | 11.5 |
+|17  | Implementacija plaćanja prijave za voditelje kluba | 9.5 |
+|18  | Testiranje stranice (inkl. workaround za Google OAuth) | 12 |
+|19  | Ispitivanje i stvaranje uputa za lokalno pokretanje aplikacije | 1 |
+
+## Šimun Vrsalović
+
+| #  | Aktivnost | Sati |
+|----|-----------|-----|
+| 1  | Postavljanje Figma projekta | 0.5 |
+| 2  | Dizajniranje korisničkog sučelja unutar Figme | 3.5 |
+| 3  | Izgradnja korisničkog sučelja u Reactu | 5.5 |
+| 4  | Spajanje Google OAuth sustava | 5 |
+| 5  | Deployment aplikacije | 12 |
+| 6  | Postavljanje i uređivanje GitHub repozitorija | 2 |
+
+## Karlo Višnjovski
+
+| #  | Aktivnost | Sati |
+|----|-----------|-----|
+| 1  | Dizajniranje korisničkog sučelja unutar Figme | 9 |
+| 2  | Izgradnja korisničkog sučelja u Reactu (HTML i CSS) | 20 |
+| 3  | Implementacija responzivnog sučelja, opcija kontrasta i opcija čitljivosti | 5 |
+| 4  | Izrada podataka za demonstraciju aplikacije | 2 |
+
+## Luka Golub
+
+| #  | Aktivnost | Sati |
+|----|-----------|-----|
+| 1  | Postavljanje OAuth-a u backendu | 10 |
+| 2  | Dodavanje osnovnih modela za registraciju | 9 |
+| 3  | Postavljanje permissions-a na URL-ove | 3 |
+| 4  | Postavljanje osnovnih dijelova Django servera | 5 |
+| 5  | Izrada dokumentacije (odstupanja za UC-ove) | 1 |
+
+## Luka Rako
+
+| #  | Aktivnost | Sati |
+|----|-----------|-----|
+| 1  | Opis projektnog zadatka | |
+| 2  | Funkcionalni zahtjevi ||
+| 3  | Opis pojedinih obrazaca ||
+| 4  | Dijagram obrazaca ||
+| 5  | Sekvencijski dijagrami ||
+| 6  | Opis ostalih zahtjeva ||
+| 7  | Dijagram komponenti ||
+| 8  | Dijagram razmještaja ||
+| 9  | Zaključak i budući rad ||
+| 10 | Izrada prezentacije ||
+
+## Kristijan Karanušić
+
+| #  | Aktivnost | Sati |
+|----|-----------|-----|
+| 1  | Funkcionalni zahtjevi | 3 |
+| 2  | Arhitektura i dizajn sustava | 4 |
+| 3  | Baza podataka | 2 |
+| 4  | Dijagram razreda | 2.5 |
+| 5  | Dijagram stanja | 6 |
+| 6  | Korištene tehnologije i alati | 1.5 |
+| 7  | Ispitivanje programskog rješenja | 5 |
+| 8  | Dnevnik sastajanja | 0.5 |
+| 9  | Popis literature | 0.5 |
+| 10 | Izrada prezentacije | 3 |
 
