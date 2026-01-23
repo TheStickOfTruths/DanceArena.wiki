@@ -160,6 +160,6 @@
 | 9  | Popis literature | 0.5 |
 | 10 | Izrada prezentacije | 3 |
 
-#Dijagram pregleda promjena
+# Dijagram pregleda promjena
 
 <img width="1200" height="864" alt="Commits" src="https://github.com/user-attachments/assets/0b6c0153-d77c-47f3-8e64-959a5316b511" />
