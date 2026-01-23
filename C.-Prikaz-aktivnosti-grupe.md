@@ -76,6 +76,7 @@
 ---
 # Tablica aktivnosti
 
+## Roko Čačija
 
 | #  | Aktivnost | Sati |
 |----|-----------|-----|
@@ -94,10 +95,6 @@
 |13  | Backend funkcije za natjecanja | 3.5 |
 |14  | Testiranje funkcija | 2 |
 |15  | Dokumentacija | 1 |
-|16  | Postavljanje DanceArena PayPal računa i implementacija pretplate | 11.5 |
-|17  | Implementacija plaćanja prijave za voditelje kluba | 9.5 |
-|18  | Testiranje stranice (inkl. workaround za Google OAuth) | 12 |
-|19  | Ispitivanje i stvaranje uputa za lokalno pokretanje aplikacije | 1 |
 
 ## Šimun Vrsalović
 
@@ -128,6 +125,10 @@
 | 3  | Postavljanje permissions-a na URL-ove | 3 |
 | 4  | Postavljanje osnovnih dijelova Django servera | 5 |
 | 5  | Izrada dokumentacije (odstupanja za UC-ove) | 1 |
+| 6  | Postavljanje DanceArena PayPal računa i implementacija pretplate | 11.5 |
+| 7  | Implementacija plaćanja prijave za voditelje kluba | 9.5 |
+| 8  | Testiranje stranice (inkl. workaround za Google OAuth) | 12 |
+| 9  | Ispitivanje i stvaranje uputa za lokalno pokretanje aplikacije | 1 |
 
 ## Luka Rako
 
