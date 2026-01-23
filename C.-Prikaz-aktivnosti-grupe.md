@@ -106,6 +106,10 @@
 | 4  | Spajanje Google OAuth sustava | 5 |
 | 5  | Deployment aplikacije | 12 |
 | 6  | Postavljanje i uređivanje GitHub repozitorija | 2 |
+| 7  | Organizator funkcionalnosti | 17 |
+| 8  | Voditelj funkcionalnosti | 13 |
+| 9  | Sudac funkcionalnosti | 8 |
+| 10 | Uređivanje stranice | 12 |
 
 ## Karlo Višnjovski
 
